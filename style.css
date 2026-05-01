@@ -1,0 +1,128 @@
+:root {
+  --green-deep: #2d5a27;
+  --green-mid: #4a7c3f;
+  --green-light: #a8c5a0;
+  --cream: #f5f0e8;
+  --warm-white: #fdfaf4;
+  --earth-brown: #6b4f3a;
+  --earth-light: #c8a882;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Lato', system-ui, sans-serif;
+  font-weight: 300;
+  color: var(--earth-brown);
+  background-color: var(--cream);
+  background-image: radial-gradient(ellipse at 80% 20%, rgba(74, 124, 63, 0.08) 0%, transparent 60%),
+                    radial-gradient(ellipse at 20% 80%, rgba(45, 90, 39, 0.06) 0%, transparent 50%);
+  min-height: 100vh;
+  padding: 2rem 1rem 4rem;
+  line-height: 1.7;
+}
+
+.leaf-bg {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(ellipse at 90% 10%, rgba(168, 197, 160, 0.25) 0%, transparent 55%),
+              radial-gradient(ellipse at 10% 90%, rgba(45, 90, 39, 0.12) 0%, transparent 45%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.card {
+  max-width: 680px;
+  margin: 0 auto;
+  background-color: var(--warm-white);
+  border-radius: 2rem 0.5rem 2rem 0.5rem;
+  border-top: 4px solid;
+  border-image: linear-gradient(to right, var(--green-deep), var(--green-mid), var(--earth-light)) 1;
+  box-shadow: 0 8px 32px rgba(45, 90, 39, 0.12), 0 2px 8px rgba(45, 90, 39, 0.08);
+  padding: 2.5rem 2rem;
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid var(--earth-light);
+  margin-bottom: 2rem;
+}
+
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--green-mid);
+  box-shadow: 0 0 0 6px rgba(168, 197, 160, 0.35), 0 4px 16px rgba(45, 90, 39, 0.2);
+  flex-shrink: 0;
+}
+
+.profile-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.profile-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--green-deep);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.profile-tagline {
+  font-size: 1rem;
+  color: var(--green-mid);
+  font-style: italic;
+}
+
+.about p {
+  font-size: 1.05rem;
+  color: var(--earth-brown);
+  margin-bottom: 1.2rem;
+}
+
+.about p:last-child {
+  margin-bottom: 0;
+}
+
+.site-footer {
+  max-width: 680px;
+  margin: 2rem auto 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--green-mid);
+  opacity: 0.8;
+}
+
+@media (min-width: 600px) {
+  .card {
+    padding: 3rem;
+  }
+
+  .profile-header {
+    flex-direction: row;
+    text-align: left;
+    align-items: center;
+  }
+
+  .profile-photo {
+    width: 180px;
+    height: 180px;
+  }
+}
